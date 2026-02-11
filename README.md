@@ -11,7 +11,7 @@ Clean geometry, thoughtful optimization, and attention to detail are the foundat
 It is important to me that the content is convenient for developers and actually solves problems, rather than just looking good in the render🤌.
 
 * 🌍  I'm based in Russian Federation
-* 🧠  I'm currently learning My main focus in learning right now is finding a unique visual language. I strive to ensure that my assets have their own unique style that goes beyond standard pipelines. I experiment with shapes and details so that each model bears my signature, transforming an ordinary object from the environment into an element of digital art.
+* 🧠  I'm currently learning my main focus in learning right now is finding a unique visual language. I strive to ensure that my assets have their own unique style that goes beyond standard pipelines. I experiment with shapes and details so that each model bears my signature, transforming an ordinary object from the environment into an element of digital art.
 * 👥  I'm looking to collaborate on Ответ простой: к любым, где есть место крутой идее. Я не ограничиваю себя рамками своей ниши. Если проект требует нестандартного подхода или выхода в смежные области — я «за». Для меня коллаборация — это не просто совместный пост, а возможность создать что-то на стыке разных направлений, чего еще никто не делал.
 
 <p align="left">
